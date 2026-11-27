@@ -1081,7 +1081,10 @@ function getSolutionProducts(solutionId) {
     let solutionProducts = [];
     
     if (solution && solution.products) {
-        solutionProducts = products.filter(p => solution.products.includes(p.name));
+        solutionProducts = products.filter(p => {
+            const safePName = p.name.replace(/[^a-z0-9]/gi, '').toLowerCase();
+            return solution.products.some(solPName => solPName.replace(/[^a-z0-9]/gi, '').toLowerCase() === safePName);
+        });
     }
     return solutionProducts;
 }

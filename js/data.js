@@ -3406,12 +3406,7 @@ const solutions = [
         "id": "obstetrics",
         "name": "Obstetrics",
         "products": [
-            "CF5&CF8",
-            "NC6 & NC7",
-            "M260",
-            "ME660",
-            "eCenter-CMS",
-            "L5"
+            "CF5 & CF8"
         ]
     },
     {
