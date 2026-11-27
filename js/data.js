@@ -3358,15 +3358,15 @@ const solutions = [
         "id": "critical-care",
         "name": "Critical Care",
         "products": [
-            "V6&V8",
-            "V2&V5",
+            "V6/V8",
+            "V2/V5",
             "NV50/60/70",
             "V3/V3 Pro",
             "V1/V1 Pro",
             "NF5",
             "K Pro Series",
             "S5",
-            "MX8900",
+            "MX8900/M800/ME900",
             "eCenter-CMS"
         ]
     },
@@ -3377,14 +3377,13 @@ const solutions = [
             "K Pro Series",
             "X8",
             "AX900",
-            "AX-700/AX-800",
+            "AX-800/AX-700",
             "AX600",
-            "AX400/AX500",
+            "AX-400/AX-500",
             "S8",
-            "MX8900",
+            "MX8900/M800/ME900",
             "L9",
-            "L5",
-            "CVL Series"
+            "L5"
         ]
     },
     {
@@ -3397,8 +3396,7 @@ const solutions = [
             "NMPro Series",
             "S5",
             "F Series",
-            "MX8900",
-            "CVL Series",
+            "MX8900/M800/ME900",
             "eCenter-CMS"
         ]
     },
@@ -3432,8 +3430,7 @@ const solutions = [
             "N Series",
             "ND Series",
             "NC6 & NC7",
-            "M260",
-            "ME660",
+            "ME660/M260",
             "eCenter-CMS"
         ]
     }
@@ -3442,7 +3439,7 @@ const categories = [];
 const _catNames = [
     "Endoscopy",
     "Ventilator", "High Flow Oxygen Therapy Humidifier", "Anesthesia Machine", "Patient Monitoring", 
-    "Defibrillator Monitor", "AED", "Surgical Light", "Operating Table", "Warmer", 
+    "Defibrillator Monitor", "AED", "Chest Compression System", "Surgical Light", "Operating Table", "Warmer", 
     "Hypothermia Treatment", "Jaundice Treatment", "Infusion System", "Ultrasound", 
     "Neonatal Care"
 ];
